@@ -1,0 +1,18 @@
+{
+  "kind" : "job",
+  "name" : "Test",
+  "group" : "",
+  "description" : "",
+  "schedule" : null,
+  "requiresApproval" : false,
+  "definition" : {
+    "steps" : [ {
+      "id" : "command",
+      "label" : "Command",
+      "icon" : "terminal",
+      "category" : "System",
+      "key" : "command-1",
+      "value" : "echo \"Hello\""
+    } ]
+  }
+}
